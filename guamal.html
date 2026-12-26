@@ -1,0 +1,171 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conoce Guamal, Meta | Guía Turística & Destino Villa El Remanso</title>
+  <meta name="description" content="Guía turística de Guamal, Meta. Descubre ríos cristalinos, el balneario Humadea, gastronomía típica llanera y su cercanía con Villa El Remanso.">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Hojas de Estilo Desacopladas -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/booking.css">
+  <link rel="stylesheet" href="css/whatsapp.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header class="site-header">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22v-7M12 15a5 5 0 0 0 5-5c0-1.5-.7-2.9-1.8-3.8A5.98 5.98 0 0 0 9 6.2 5 5 0 0 0 7 10a5 5 0 0 0 5 5Z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span>Guamal Mini Barrio</span>
+          <span class="brand-text-sub">Villa El Remanso &bull; Meta, Colombia</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="alojamiento.html" class="nav-link">Cabañas</a>
+        <a href="experiencias.html" class="nav-link">Experiencias</a>
+        <a href="galeria.html" class="nav-link">Galería</a>
+        <a href="guamal.html" class="nav-link active">Destino Guamal</a>
+        <a href="contacto.html" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="nav-admin-link">Personal / Admin</a>
+        <button class="btn btn-primary btn-sm" data-book-cabin="casa-ceiba">Reservar</button>
+        <button class="mobile-toggle-btn" id="mobileMenuToggle" aria-label="Abrir menú">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú Móvil -->
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link">Inicio &rarr;</a></li>
+      <li><a href="alojamiento.html" class="mobile-nav-link">Cabañas &rarr;</a></li>
+      <li><a href="experiencias.html" class="mobile-nav-link">Experiencias &rarr;</a></li>
+      <li><a href="galeria.html" class="mobile-nav-link">Galería &rarr;</a></li>
+      <li><a href="guamal.html" class="mobile-nav-link active">Destino Guamal &rarr;</a></li>
+      <li><a href="contacto.html" class="mobile-nav-link">Contacto &rarr;</a></li>
+    </ul>
+  </aside>
+
+  <!-- Contenido -->
+  <main class="section">
+    <div class="container">
+      <div class="guamal-hero-banner">
+        <span class="section-badge" style="background-color:rgba(255,255,255,0.2); color:var(--color-guamal-gold-light);">Tierra de Ríos y Cordillera</span>
+        <h1 style="color:var(--color-white); margin-bottom:12px;">Guamal, la Joya Hídrica del Meta</h1>
+        <p style="color:rgba(255,255,255,0.9); max-width:650px; margin:0 auto; font-size:1.05rem;">
+          Ubicado a tan solo 45 minutos de Villavicencio, Guamal es reconocido por su riqueza natural, sus caudalosos ríos de aguas mansas y la calidez hospitalaria de su gente.
+        </p>
+      </div>
+
+      <!-- Atractivo 1 -->
+      <article class="attraction-card">
+        <img src="assets/images/hero-cabanas.jpg" alt="Río Humadea en Guamal Meta" class="attraction-img">
+        <div class="attraction-info">
+          <span class="badge badge-info" style="margin-bottom:8px;">A 10 min de Villa El Remanso</span>
+          <h2 style="font-size:1.8rem; margin-bottom:12px;">El Balneario del Río Humadea</h2>
+          <p style="font-size:0.95rem; line-height:1.7; color:var(--color-text-secondary); margin-bottom:16px;">
+            El río Humadea es el principal referente turístico del municipio. Sus playas de arena suave y pozos cristalinos de profundidad moderada lo convierten en el lugar perfecto para disfrutar de un día de sol con sancochos de leña y paseos de río tradicionales.
+          </p>
+          <div class="badge badge-gold">Recomendado para toda la familia</div>
+        </div>
+      </article>
+
+      <!-- Atractivo 2 -->
+      <article class="attraction-card reverse">
+        <img src="assets/images/hero-cabanas.jpg" alt="Gastronomía llanera de Guamal" class="attraction-img">
+        <div class="attraction-info">
+          <span class="badge badge-warning" style="margin-bottom:8px;">Gastronomía Auténtica</span>
+          <h2 style="font-size:1.8rem; margin-bottom:12px;">Sabor y Tradición Llanera</h2>
+          <p style="font-size:0.95rem; line-height:1.7; color:var(--color-text-secondary); margin-bottom:16px;">
+            La cocina de Guamal combina los cortes tradicionales de carne a la perra, mamona asada a la brasa, cachama frita, pan de arroz artesanal y deliciosos dulces de torombolo y marañón. En Villa El Remanso te orientamos hacia los asaderos más tradicionales de la región.
+          </p>
+          <div class="badge badge-success">Platos típicos a precios justos</div>
+        </div>
+      </article>
+
+      <!-- Atractivo 3 -->
+      <article class="attraction-card">
+        <img src="assets/images/hero-cabanas.jpg" alt="Piedemonte llanero y rutas" class="attraction-img">
+        <div class="attraction-info">
+          <span class="badge badge-gold" style="margin-bottom:8px;">Geografía Privilegiada</span>
+          <h2 style="font-size:1.8rem; margin-bottom:12px;">El Clima Ideal del Piedemonte</h2>
+          <p style="font-size:0.95rem; line-height:1.7; color:var(--color-text-secondary); margin-bottom:16px;">
+            Al estar ubicado justo donde la cordillera oriental se encuentra con las grandes sabanas, Guamal goza de una brisa constante que refresca las tardes y madrugadas, evitando el calor sofocante de otras zonas llaneras.
+          </p>
+          <div class="badge badge-info">Temperatura promedio: 24°C - 28°C</div>
+        </div>
+      </article>
+
+      <!-- Llamado final -->
+      <div style="background-color:var(--color-white); border-radius:var(--radius-2xl); padding:40px; text-align:center; border:1px solid var(--color-border); margin-top:40px;">
+        <h3 style="margin-bottom:12px;">Haz de Guamal Mini Barrio tu base de descanso</h3>
+        <p style="color:var(--color-text-secondary); max-width:600px; margin:0 auto 24px;">
+          Descubre todos los encantos del Meta mientras disfrutas del confort y la serenidad de nuestras cabañas bioclimáticas.
+        </p>
+        <button class="btn btn-primary btn-lg" data-book-cabin="casa-ceiba">
+          Consultar Fechas Disponibles
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Guamal Mini Barrio (Villa El Remanso). Meta, Colombia.</div>
+      <div>Desarrollo Front-End &bull; Autor: Jeison Molina</div>
+    </div>
+  </footer>
+
+  <!-- Modal y WhatsApp -->
+  <div class="booking-modal-backdrop" id="bookingModalBackdrop">
+    <div class="booking-modal-container">
+      <div class="booking-modal-header"><h3 class="booking-modal-title">Reservar</h3><button class="modal-close-btn" id="bookingModalClose">&times;</button></div>
+      <div class="booking-modal-body" id="bookingModalDynamicContent"></div>
+    </div>
+  </div>
+
+  <div class="wa-floating-container">
+    <div class="wa-chat-popup" id="waChatPopup">
+      <div class="wa-chat-header"><div class="wa-header-info"><div class="wa-agent-avatar">GM</div><div class="wa-agent-meta"><h4>Asesor Villa El Remanso</h4><p>En línea</p></div></div><button class="wa-chat-close" id="waChatClose">&times;</button></div>
+      <div class="wa-chat-body">
+        <div class="wa-message-bubble">¿Deseas saber cómo llegar a Guamal desde Bogotá o Villavicencio? Escríbenos.</div>
+        <form class="wa-form" id="waLeadForm">
+          <div class="wa-form-group"><input type="text" id="waGuestName" class="wa-form-input" placeholder="Tu nombre" required></div>
+          <button type="submit" class="wa-submit-btn">Preguntar Cómo Llegar</button>
+        </form>
+      </div>
+    </div>
+    <button class="wa-trigger-btn" id="waTriggerBtn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg></button>
+  </div>
+
+  <div class="toast-container"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/whatsapp.js"></script>
+</body>
+</html>

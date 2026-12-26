@@ -1,0 +1,136 @@
+﻿/**
+ * ==============================================================================
+ * PROYECTO: Guamal Mini Barrio (Villa El Remanso) - Ecosistema Front-End
+ * ARCHIVO: variables.css
+ * DESCRIPCIÓN: Definición de variables CSS (Custom Properties) para el Sistema de Diseño.
+ *              Incluye tokens de color institucionales (WCAG AAA), tipografías,
+ *              escalas de espaciado, sombras y radios de borde.
+ * AUTOR: Jeison Molina
+ * EVIDENCIA: GA6-220501096-AA4-EV03 (Generar plantillas y estilos)
+ * ==============================================================================
+ */
+
+:root {
+  /* ==========================================================================
+     1. PALETA CROMÁTICA INSTITUCIONAL (Conforme al Documento de Diseño UI)
+     ========================================================================== */
+  /* Verde Bosque Primario: Identidad campestre, titulares, botones primarios */
+  --color-guamal-green: #1E3A34;
+  /* Verde Esmeralda Secundario: Estados hover, acentos de naturaleza */
+  --color-guamal-green-light: #2A5048;
+  /* Verde Suave: Fondos sutiles, badges de éxito */
+  --color-guamal-green-soft: #E8F0ED;
+
+  /* Crema Cálido: Fondo principal del sitio público, confort visual */
+  --color-guamal-cream: #F9F6F0;
+  --color-guamal-cream-dark: #EFE8DA;
+
+  /* Dorado Llanero: Acentos de lujo, estrellas, destacados */
+  --color-guamal-gold: #D4A373;
+  --color-guamal-gold-light: #F4E8D8;
+  --color-guamal-gold-dark: #B88251;
+
+  /* Tonos Neutros y Superficies */
+  --color-white: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F8FAFC;
+  --color-border: #E2E8F0;
+  --color-border-dark: #CBD5E1;
+
+  /* Jerarquía de Texto (WCAG 2.1 AAA - Alto contraste) */
+  --color-text-main: #2D3748;
+  --color-text-secondary: #4A5568;
+  --color-text-muted: #64748B;
+  --color-text-light: #94A3B8;
+  --color-text-on-dark: #FFFFFF;
+
+  /* Estados y Alertas Semánticas */
+  --color-success: #10B981;
+  --color-success-bg: #ECFDF5;
+  --color-warning: #F59E0B;
+  --color-warning-bg: #FFFBEB;
+  --color-danger: #EF4444;
+  --color-danger-bg: #FEF2F2;
+  --color-info: #3B82F6;
+  --color-info-bg: #EFF6FF;
+
+  /* ==========================================================================
+     2. JERARQUÍA TIPOGRÁFICA INSTITUCIONAL
+     ========================================================================== */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Outfit', sans-serif;
+
+  /* Tamaños de Fuente */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 1.875rem;  /* 30px */
+  --text-4xl: 2.25rem;   /* 36px */
+  --text-5xl: 3rem;      /* 48px */
+
+  /* Pesos de Fuente */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-black: 800;
+
+  /* ==========================================================================
+     3. ESPACIADO Y SISTEMA DE REJILLA (8-Point Grid System)
+     ========================================================================== */
+  --spacing-1: 0.25rem;  /* 4px */
+  --spacing-2: 0.5rem;   /* 8px */
+  --spacing-3: 0.75rem;  /* 12px */
+  --spacing-4: 1rem;     /* 16px */
+  --spacing-5: 1.25rem;  /* 20px */
+  --spacing-6: 1.5rem;   /* 24px */
+  --spacing-8: 2rem;     /* 32px */
+  --spacing-10: 2.5rem;  /* 40px */
+  --spacing-12: 3rem;    /* 48px */
+  --spacing-16: 4rem;    /* 64px */
+  --spacing-20: 5rem;    /* 80px */
+
+  /* ==========================================================================
+     4. RADIOS DE BORDE (Curvatura Ergonómica y Moderna)
+     ========================================================================== */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-full: 9999px;
+
+  /* ==========================================================================
+     5. SOMBRAS Y ELEVACIONES (Box Shadows)
+     ========================================================================== */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 2px 4px rgba(30, 58, 52, 0.06);
+  --shadow-md: 0 4px 12px rgba(30, 58, 52, 0.08);
+  --shadow-lg: 0 10px 25px rgba(30, 58, 52, 0.12);
+  --shadow-xl: 0 20px 40px rgba(30, 58, 52, 0.16);
+  --shadow-glow: 0 0 20px rgba(212, 163, 115, 0.35);
+
+  /* ==========================================================================
+     6. TRANSICIONES Y VELOCIDADES DE ANIMACIÓN
+     ========================================================================== */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Capas de Profundidad (Z-Index) */
+  --z-base: 1;
+  --z-nav: 50;
+  --z-dropdown: 100;
+  --z-floating: 200;
+  --z-modal-backdrop: 500;
+  --z-modal: 600;
+  --z-toast: 1000;
+
+  /* Ancho Máximo de Contenedor */
+  --container-max-width: 1240px;
+}

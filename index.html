@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guamal Mini Barrio (Villa El Remanso) | Hospedaje Campestre & Ecoturismo</title>
+  <meta name="description" content="Complejo turístico campestre con cabañas bioclimáticas en Guamal, Meta. Desconexión natural, confort moderno, piscina natural y experiencias llaneras.">
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans, Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos Modulares Desacoplados -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/cabanas.css">
+  <link rel="stylesheet" href="css/booking.css">
+  <link rel="stylesheet" href="css/whatsapp.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- ==============================================================================
+       HEADER / BARRA DE NAVEGACIÓN SUPERIOR (Glassmorphism & Mobile Drawer)
+       ============================================================================== -->
+  <header class="site-header">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo" aria-label="Inicio Guamal Mini Barrio">
+        <div class="brand-icon">
+          <!-- Icono de Árbol / Naturaleza -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22v-7M12 15a5 5 0 0 0 5-5c0-1.5-.7-2.9-1.8-3.8A5.98 5.98 0 0 0 9 6.2 5 5 0 0 0 7 10a5 5 0 0 0 5 5Z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span>Guamal Mini Barrio</span>
+          <span class="brand-text-sub">Villa El Remanso &bull; Meta, Colombia</span>
+        </div>
+      </a>
+
+      <!-- Menú de Navegación de Escritorio -->
+      <nav class="nav-menu" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link active">Inicio</a>
+        <a href="alojamiento.html" class="nav-link">Cabañas</a>
+        <a href="experiencias.html" class="nav-link">Experiencias</a>
+        <a href="galeria.html" class="nav-link">Galería</a>
+        <a href="guamal.html" class="nav-link">Destino Guamal</a>
+        <a href="contacto.html" class="nav-link">Contacto</a>
+      </nav>
+
+      <!-- Botones de Acción -->
+      <div class="nav-actions">
+        <a href="login.html" class="nav-admin-link" title="Consola de Administración">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Personal / Admin
+        </a>
+        <button class="btn btn-primary btn-sm" data-book-cabin="casa-ceiba">
+          Reservar Ahora
+        </button>
+        <!-- Toggle Hamburguesa para Móvil -->
+        <button class="mobile-toggle-btn" id="mobileMenuToggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú Móvil Desplegable (Drawer) -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menú móvil">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 24px;">
+      <span style="font-weight:bold; font-size:1.1rem; color:var(--color-guamal-green);">Menú Principal</span>
+      <button id="mobileDrawerClose" style="font-size:1.5rem; color:var(--color-text-main);">&times;</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link active">Inicio &rarr;</a></li>
+      <li><a href="alojamiento.html" class="mobile-nav-link">Nuestras Cabañas &rarr;</a></li>
+      <li><a href="experiencias.html" class="mobile-nav-link">Experiencias & Actividades &rarr;</a></li>
+      <li><a href="galeria.html" class="mobile-nav-link">Galería Fotográfica &rarr;</a></li>
+      <li><a href="guamal.html" class="mobile-nav-link">Conoce Guamal, Meta &rarr;</a></li>
+      <li><a href="contacto.html" class="mobile-nav-link">Contacto & Ubicación &rarr;</a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <button class="btn btn-primary btn-block btn-lg" data-book-cabin="casa-ceiba">
+        Cotizar y Reservar Estadía
+      </button>
+      <a href="login.html" class="btn btn-outline btn-block btn-sm">
+        Acceso Panel Administrativo
+      </a>
+    </div>
+  </aside>
+
+  <!-- ==============================================================================
+       HERO SECTION (Con Fotografía Auténtica del Predio y Gradiente Inmersivo)
+       ============================================================================== -->
+  <main id="main-content">
+    <section class="hero-section">
+      <div class="hero-backdrop">
+        <img src="assets/images/hero-cabanas.jpg" alt="Complejo turístico campestre Guamal Mini Barrio Villa El Remanso" class="hero-backdrop-img">
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          Turismo Campestre Bioclimático en el Meta
+        </div>
+        <h1 class="hero-title">
+          Conecta con la naturaleza en <span>Guamal Mini Barrio</span>
+        </h1>
+        <p class="hero-description">
+          Disfruta de cabañas bioclimáticas independientes, senderos empedrados, avistamiento de aves y el clima perfecto de los llanos colombianos en Villa El Remanso.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-gold btn-lg" data-book-cabin="casa-ceiba">
+            Consultar Disponibilidad
+          </button>
+          <a href="alojamiento.html" class="btn btn-outline-white btn-lg">
+            Explorar Cabañas
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================================
+         BARRA FLOTANTE DE BÚSQUEDA RÁPIDA (Search Bar Widget Integrado)
+         ============================================================================== -->
+    <div class="container hero-search-wrapper">
+      <div class="search-box">
+        <form id="heroSearchForm" class="search-form-grid">
+          <div class="search-field">
+            <label class="search-label" for="searchCheckIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Llegada (Check-in)
+            </label>
+            <input type="date" id="searchCheckIn" class="search-input" required>
+          </div>
+
+          <div class="search-field">
+            <label class="search-label" for="searchCheckOut">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Salida (Check-out)
+            </label>
+            <input type="date" id="searchCheckOut" class="search-input" required>
+          </div>
+
+          <div class="search-field">
+            <label class="search-label" for="searchGuests">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              Huéspedes
+            </label>
+            <select id="searchGuests" class="search-input">
+              <option value="2">2 Personas (Pareja)</option>
+              <option value="4" selected>4 Personas (Familia)</option>
+              <option value="6">6 Personas</option>
+              <option value="8">8 Personas</option>
+              <option value="10">10 Personas (Grupo)</option>
+            </select>
+          </div>
+
+          <div>
+            <button type="submit" class="btn btn-primary btn-block" style="height: 44px; margin-top: auto;">
+              Buscar Disponibilidad
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ==============================================================================
+         CATÁLOGO DE CABAÑAS DESTACADAS (Casa Ceiba, Casa Samán, Casa Moriche)
+         ============================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-badge">Hospedaje Campestre</span>
+          <h2 class="section-title">Nuestras Cabañas Bioclimáticas</h2>
+          <p class="section-subtitle">
+            Espacios independientes construidos para armonizar con el paisaje llanero, garantizando máxima privacidad, ventilación fresca y descanso reparador.
+          </p>
+        </div>
+
+        <div class="cabins-grid">
+          <!-- Cabaña 1: Casa Ceiba -->
+          <article class="cabin-card">
+            <div class="cabin-image-wrap">
+              <img src="assets/images/hero-cabanas.jpg" alt="Casa Ceiba en Guamal Mini Barrio" class="cabin-image">
+              <div class="cabin-badge-price">
+                Desde <strong>$450.000 COP</strong> / noche
+              </div>
+              <div class="cabin-badge-status">
+                <span class="badge badge-success">Disponible</span>
+              </div>
+            </div>
+            <div class="cabin-card-content">
+              <div class="cabin-card-header">
+                <h3 class="cabin-title">Casa Ceiba</h3>
+                <p class="cabin-short-desc">La joya bioclimática con capacidad amplia para familias numerosas, asador y jacuzzi.</p>
+              </div>
+
+              <div class="cabin-specs">
+                <div class="spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                  Máx 10 pers.
+                </div>
+                <div class="spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7"/><path d="M21 7H3"/></svg>
+                  3 Habitaciones
+                </div>
+                <div class="spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-2.12 0l-.88.88a1.5 1.5 0 0 0 0 2.12L6 9"/></svg>
+                  2 Baños
+                </div>
+              </div>
+
+              <div class="cabin-amenities">
+                <span class="amenity-chip">Jacuzzi Privado</span>
+                <span class="amenity-chip">Cocina Equipada</span>
+                <span class="amenity-chip">Zona BBQ</span>
+                <span class="amenity-chip">Wifi Fibra</span>
+              </div>
+
+              <div class="cabin-actions">
+                <a href="alojamiento.html#casa-ceiba" class="btn btn-outline btn-sm">Ver Detalles</a>
+                <button class="btn btn-primary btn-sm" data-book-cabin="casa-ceiba">Reservar</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cabaña 2: Casa Samán -->
+          <article class="cabin-card">
+            <div class="cabin-image-wrap">
+              <img src="assets/images/hero-cabanas.jpg" alt="Casa Samán en Guamal Mini Barrio" class="cabin-image">
+              <div class="cabin-badge-price">
+                Desde <strong>$380.000 COP</strong> / noche
+              </div>
+              <div class="cabin-badge-status">
+                <span class="badge badge-success">Disponible</span>
+              </div>
+            </div>
+            <div class="cabin-card-content">
+              <div class="cabin-card-header">
+                <h3 class="cabin-title">Casa Samán</h3>
+                <p class="cabin-short-desc">Confort campestre con balcón de hamacas, amplios ventanales y cocina tipo americana.</p>
+              </div>
+
+              <div class="cabin-specs">
+                <div class="spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                  Máx 8 pers.
+                </div>
+                <div class="spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7"/><path d="M21 7H3"/></svg>
+                  2 Habitaciones
+                </div>
+                <div class="spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-2.12 0l-.88.88a1.5 1.5 0 0 0 0 2.12L6 9"/></svg>
+                  2 Baños
+                </div>
+              </div>
+
+              <div class="cabin-amenities">
+                <span class="amenity-chip">Hamacas</span>
+                <span class="amenity-chip">Cocina Integral</span>
+                <span class="amenity-chip">Smart TV 55"</span>
+                <span class="amenity-chip">Parqueadero</span>
+              </div>
+
+              <div class="cabin-actions">
+                <a href="alojamiento.html#casa-saman" class="btn btn-outline btn-sm">Ver Detalles</a>
+                <button class="btn btn-primary btn-sm" data-book-cabin="casa-saman">Reservar</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cabaña 3: Casa Moriche -->
+          <article class="cabin-card">
+            <div class="cabin-image-wrap">
+              <img src="assets/images/hero-cabanas.jpg" alt="Casa Moriche en Guamal Mini Barrio" class="cabin-image">
+              <div class="cabin-badge-price">
+                Desde <strong>$290.000 COP</strong> / noche
+              </div>
+              <div class="cabin-badge-status">
+                <span class="badge badge-success">Disponible</span>
+              </div>
+            </div>
+            <div class="cabin-card-content">
+              <div class="cabin-card-header">
+                <h3 class="cabin-title">Casa Moriche</h3>
+                <p class="cabin-short-desc">Refugio íntimo y acogedor, perfecto para parejas o grupos reducidos con terraza propia.</p>
+              </div>
+
+              <div class="cabin-specs">
+                <div class="spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                  Máx 5 pers.
+                </div>
+                <div class="spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7"/><path d="M21 7H3"/></svg>
+                  2 Habitaciones
+                </div>
+                <div class="spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-2.12 0l-.88.88a1.5 1.5 0 0 0 0 2.12L6 9"/></svg>
+                  1 Baño
+                </div>
+              </div>
+
+              <div class="cabin-amenities">
+                <span class="amenity-chip">Terraza Privada</span>
+                <span class="amenity-chip">Mini Bar</span>
+                <span class="amenity-chip">Zona Fogata</span>
+                <span class="amenity-chip">Jardín de Aves</span>
+              </div>
+
+              <div class="cabin-actions">
+                <a href="alojamiento.html#casa-moriche" class="btn btn-outline btn-sm">Ver Detalles</a>
+                <button class="btn btn-primary btn-sm" data-book-cabin="casa-moriche">Reservar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================================
+         EXPERIENCIAS Y ATRACTIVOS (Piscina natural, senderos, naturaleza)
+         ============================================================================== -->
+    <section class="section" style="background-color: var(--color-white);">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-badge">Ecoturismo Llanero</span>
+          <h2 class="section-title">Experiencias Inolvidables en Guamal</h2>
+          <p class="section-subtitle">
+            Combina tu estancia con actividades al aire libre diseñadas para revitalizar el cuerpo y la mente.
+          </p>
+        </div>
+
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+          <div class="card" style="padding: 24px; text-align:center;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; background-color: var(--color-guamal-green-soft); color: var(--color-guamal-green); display:flex; align-items:center; justify-content:center; margin: 0 auto 16px;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M2 16h20M2 8h20"/></svg>
+            </div>
+            <h3 style="font-size:1.25rem; margin-bottom:8px;">Piscina Natural de Río</h3>
+            <p style="font-size:0.9rem; color:var(--color-text-secondary);">Aguas cristalinas provenientes de la cordillera para refrescarse en las mañanas soleadas.</p>
+          </div>
+
+          <div class="card" style="padding: 24px; text-align:center;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; background-color: var(--color-guamal-gold-light); color: var(--color-guamal-gold-dark); display:flex; align-items:center; justify-content:center; margin: 0 auto 16px;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3 style="font-size:1.25rem; margin-bottom:8px;">Senderos Ecológicos</h3>
+            <p style="font-size:0.9rem; color:var(--color-text-secondary);">Caminatas guiadas por caminos empedrados entre morichales y árboles centenarios.</p>
+          </div>
+
+          <div class="card" style="padding: 24px; text-align:center;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; background-color: var(--color-guamal-green-soft); color: var(--color-guamal-green); display:flex; align-items:center; justify-content:center; margin: 0 auto 16px;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+            </div>
+            <h3 style="font-size:1.25rem; margin-bottom:8px;">Noches de Fogata</h3>
+            <p style="font-size:0.9rem; color:var(--color-text-secondary);">Espacio habilitado para compartir al calor del fuego bajo el cielo estrellado llanero.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================================
+         BANNER DE LLAMADO A LA ACCIÓN (CTA)
+         ============================================================================== -->
+    <section class="section" style="background: linear-gradient(135deg, var(--color-guamal-green), var(--color-guamal-green-light)); color: var(--color-white); text-align:center;">
+      <div class="container" style="max-width:760px;">
+        <span class="section-badge" style="background-color:rgba(255,255,255,0.2); color:var(--color-guamal-gold-light);">Reserva con Anticipo del 50%</span>
+        <h2 style="color:var(--color-white); font-size:clamp(2rem, 4vw, 3rem); margin-bottom:16px;">
+          ¿Listo para escapar de la rutina urbana?
+        </h2>
+        <p style="color:rgba(255,255,255,0.85); font-size:1.1rem; margin-bottom:32px;">
+          Asegura tus fechas hoy mismo. Cotiza de manera instantánea o comunícate directamente con nuestro equipo de hospitalidad.
+        </p>
+        <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+          <button class="btn btn-gold btn-lg" data-book-cabin="casa-ceiba">
+            Reservar Mi Estancia Ahora
+          </button>
+          <a href="https://wa.me/573103456789" target="_blank" class="btn btn-outline-white btn-lg">
+            Consultar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==============================================================================
+       FOOTER CORPORATIVO
+       ============================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="color:var(--color-white); margin-bottom:16px;">
+            <div class="brand-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22v-7M12 15a5 5 0 0 0 5-5c0-1.5-.7-2.9-1.8-3.8A5.98 5.98 0 0 0 9 6.2 5 5 0 0 0 7 10a5 5 0 0 0 5 5Z"/>
+              </svg>
+            </div>
+            <span>Guamal Mini Barrio</span>
+          </div>
+          <p>
+            Complejo campestre Villa El Remanso en Guamal, Meta. Hospitalidad bioclimática, descanso familiar y turismo sostenible en la puerta del llano.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="alojamiento.html">Catálogo de Cabañas</a></li>
+            <li><a href="experiencias.html">Experiencias y Río</a></li>
+            <li><a href="galeria.html">Galería Fotográfica</a></li>
+            <li><a href="guamal.html">Destino Guamal (Meta)</a></li>
+            <li><a href="contacto.html">Contacto y Cómo Llegar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto y Ubicación</h4>
+          <ul class="footer-links">
+            <li><span>📍 Guamal, Meta, Colombia</span></li>
+            <li><span>📞 +57 310 345 6789</span></li>
+            <li><span>✉️ reservas@guamalminibarrio.com</span></li>
+            <li><span>⏰ Recepción: 7:00 AM - 9:00 PM</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Acceso Administrativo</h4>
+          <p style="margin-bottom:16px;">
+            Módulo exclusivo para recepción, control de caja y directores del complejo turístico.
+          </p>
+          <a href="login.html" class="btn btn-outline-white btn-sm">
+            Ingreso Empleados (RBAC)
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Guamal Mini Barrio (Villa El Remanso). Todos los derechos reservados.
+        </div>
+        <div>
+          Diseño y Desarrollo Web Front-End &bull; Autor: <strong>Jeison Molina</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==============================================================================
+       MODAL SPA FLOTANTE DE RESERVAS
+       ============================================================================== -->
+  <div class="booking-modal-backdrop" id="bookingModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="booking-modal-container">
+      <div class="booking-modal-header">
+        <h3 class="booking-modal-title" id="bookingModalTitle">Motor de Reservas en Línea</h3>
+        <button class="modal-close-btn" id="bookingModalClose" aria-label="Cerrar modal de reserva">&times;</button>
+      </div>
+
+      <!-- Stepper -->
+      <div class="booking-stepper">
+        <div class="step-indicator active">
+          <div class="step-number">1</div>
+          <span>Fechas y Cabaña</span>
+        </div>
+        <div style="width:30px; height:2px; background-color:var(--color-border);"></div>
+        <div class="step-indicator">
+          <div class="step-number">2</div>
+          <span>Datos del Huésped</span>
+        </div>
+        <div style="width:30px; height:2px; background-color:var(--color-border);"></div>
+        <div class="step-indicator">
+          <div class="step-number">3</div>
+          <span>Comprobante</span>
+        </div>
+      </div>
+
+      <!-- Contenedor dinámico inyectado por booking.js -->
+      <div class="booking-modal-body" id="bookingModalDynamicContent"></div>
+    </div>
+  </div>
+
+  <!-- ==============================================================================
+       WIDGET FLOTANTE DE WHATSAPP (CRM Lead Capture)
+       ============================================================================== -->
+  <div class="wa-floating-container">
+    <div class="wa-chat-popup" id="waChatPopup">
+      <div class="wa-chat-header">
+        <div class="wa-header-info">
+          <div class="wa-agent-avatar">GM</div>
+          <div class="wa-agent-meta">
+            <h4>Asesor Villa El Remanso</h4>
+            <p>En línea &bull; Respuesta rápida</p>
+          </div>
+        </div>
+        <button class="wa-chat-close" id="waChatClose" aria-label="Cerrar chat">&times;</button>
+      </div>
+      <div class="wa-chat-body">
+        <div class="wa-message-bubble">
+          ¡Hola! 👋 Bienvenido a Guamal Mini Barrio. ¿En qué podemos asesorarte hoy? Déjanos tus datos y te atendemos al instante.
+        </div>
+        <form class="wa-form" id="waLeadForm">
+          <div class="wa-form-group">
+            <label class="wa-form-label" for="waGuestName">Tu Nombre Completo</label>
+            <input type="text" id="waGuestName" class="wa-form-input" required placeholder="Ej. Camila Morales">
+          </div>
+          <div class="wa-form-group">
+            <label class="wa-form-label" for="waGuestsCount">Huéspedes Estimados</label>
+            <select id="waGuestsCount" class="wa-form-input">
+              <option value="2">2 Personas (Pareja)</option>
+              <option value="4" selected>4 Personas</option>
+              <option value="6">6 Personas</option>
+              <option value="8+">8 o más personas</option>
+            </select>
+          </div>
+          <div class="wa-form-group">
+            <label class="wa-form-label" for="waCustomMsg">Mensaje o Fechas</label>
+            <input type="text" id="waCustomMsg" class="wa-form-input" placeholder="Ej. Fin de semana de festivo">
+          </div>
+          <button type="submit" class="wa-submit-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg>
+            Iniciar Asesoría en WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Botón Pulsante -->
+    <button class="wa-trigger-btn" id="waTriggerBtn" aria-label="Abrir asesoría de WhatsApp">
+      <div class="wa-badge-unread">1</div>
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Contenedor de Toasts -->
+  <div class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts Modulares Desacoplados -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/whatsapp.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acceso Administrativo | Guamal Mini Barrio (Villa El Remanso)</title>
+  <meta name="description" content="Portal de inicio de sesión para el personal de administración y recepción de Guamal Mini Barrio (Villa El Remanso).">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Hojas de Estilo Desacopladas -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body style="background-color: var(--color-guamal-cream);">
+
+  <div class="login-page-wrapper">
+    <div class="login-card">
+      <div class="login-header">
+        <a href="index.html" style="display:inline-flex; align-items:center; gap:8px; margin-bottom:16px;">
+          <div style="width:36px; height:36px; border-radius:var(--radius-md); background-color:var(--color-guamal-green); color:var(--color-guamal-gold); display:flex; align-items:center; justify-content:center;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-7M12 15a5 5 0 0 0 5-5c0-1.5-.7-2.9-1.8-3.8A5.98 5.98 0 0 0 9 6.2 5 5 0 0 0 7 10a5 5 0 0 0 5 5Z"/></svg>
+          </div>
+          <span style="font-family:var(--font-serif); font-size:1.2rem; font-weight:bold; color:var(--color-guamal-green);">Guamal Mini Barrio</span>
+        </a>
+        <h1 style="font-size:1.6rem; margin-bottom:6px;">Consola de Gestión</h1>
+        <p style="font-size:0.85rem; color:var(--color-text-muted);">
+          Ingresa tus credenciales autorizadas (RBAC) para acceder al panel de control.
+        </p>
+      </div>
+
+      <form id="adminLoginForm">
+        <div class="form-group">
+          <label class="form-label" for="loginEmail">Correo Institucional</label>
+          <input type="email" id="loginEmail" class="form-control" required placeholder="admin@guamal.com" value="admin@guamal.com">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="loginPassword">Contraseña</label>
+          <input type="password" id="loginPassword" class="form-control" required placeholder="••••••••" value="admin123">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg" style="margin-top:16px;">
+          Iniciar Sesión en el Sistema
+        </button>
+      </form>
+
+      <!-- Botones de Acceso Rápido Automático -->
+      <div class="login-demo-roles">
+        <h5>Entorno de Pruebas (Inicio Automático con 1 Clic):</h5>
+        <div style="display:flex; flex-direction:column; gap:6px; margin-top:8px;">
+          <button type="button" class="btn btn-outline btn-sm btn-block" data-demo-role="RECEPCIONISTA" style="justify-content:space-between; padding:8px 14px;">
+            <span><strong>RECEPCIONISTA</strong> (Carlos Méndez)</span>
+            <span style="font-size:0.75rem; color:var(--color-text-muted);">Reservas & Gantt &rarr;</span>
+          </button>
+          <button type="button" class="btn btn-primary btn-sm btn-block" data-demo-role="ADMINISTRADOR" style="justify-content:space-between; padding:8px 14px;">
+            <span><strong>ADMINISTRADOR</strong> (Jeison Molina)</span>
+            <span style="font-size:0.75rem; color:rgba(255,255,255,0.8);">KPIs, Precios & Excel &rarr;</span>
+          </button>
+          <button type="button" class="btn btn-gold btn-sm btn-block" data-demo-role="SUPERADMIN" style="justify-content:space-between; padding:8px 14px;">
+            <span><strong>SUPERADMIN</strong> (Jeison Molina)</span>
+            <span style="font-size:0.75rem; color:rgba(255,255,255,0.9);">Control Total &rarr;</span>
+          </button>
+        </div>
+        <p style="font-size:0.72rem; color:var(--color-text-muted); margin-top:10px; margin-bottom:0; text-align:center;">
+          Al presionar cualquier botón de rol, la sesión iniciará automáticamente.
+        </p>
+      </div>
+
+      <div style="text-align:center; margin-top:20px;">
+        <a href="index.html" style="font-size:0.85rem; color:var(--color-text-secondary); text-decoration:underline;">
+          &larr; Volver al Portal Turístico Público
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

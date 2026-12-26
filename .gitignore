@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+*.rar
+*.zip
+~$*
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/

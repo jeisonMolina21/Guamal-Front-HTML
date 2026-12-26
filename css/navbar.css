@@ -1,0 +1,232 @@
+﻿/**
+ * ==============================================================================
+ * PROYECTO: Guamal Mini Barrio (Villa El Remanso) - Ecosistema Front-End
+ * ARCHIVO: navbar.css
+ * DESCRIPCIÓN: Estilos de la barra de navegación superior (Header/Navbar).
+ *              Incluye efecto Glassmorphism (desenfoque de cristal), menú responsive
+ *              móvil y estados de enlace activo.
+ * AUTOR: Jeison Molina
+ * ==============================================================================
+ */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: var(--z-nav);
+  background-color: rgba(249, 246, 240, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(30, 58, 52, 0.08);
+  transition: all var(--transition-normal);
+}
+
+.site-header.scrolled {
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: var(--shadow-sm);
+  border-bottom-color: rgba(30, 58, 52, 0.12);
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+/* ==========================================================================
+   LOGO INSTITUCIONAL
+   ========================================================================== */
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-guamal-green);
+  text-decoration: none;
+}
+
+.brand-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--color-guamal-green), var(--color-guamal-green-light));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-guamal-gold);
+  box-shadow: var(--shadow-xs);
+  flex-shrink: 0;
+}
+
+.brand-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-text-sub {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-guamal-gold-dark);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* ==========================================================================
+   ENLACES DE NAVEGACIÓN (Desktop)
+   ========================================================================== */
+.nav-menu {
+  display: none;
+  align-items: center;
+  gap: var(--spacing-6);
+}
+
+@media (min-width: 992px) {
+  .nav-menu {
+    display: flex;
+  }
+}
+
+.nav-link {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-main);
+  padding: 8px 12px;
+  border-radius: var(--radius-full);
+  position: relative;
+  transition: all var(--transition-fast);
+}
+
+.nav-link:hover {
+  color: var(--color-guamal-green);
+  background-color: rgba(30, 58, 52, 0.05);
+}
+
+.nav-link.active {
+  color: var(--color-guamal-green);
+  font-weight: var(--font-weight-bold);
+  background-color: rgba(30, 58, 52, 0.08);
+}
+
+/* ==========================================================================
+   ACCIONES DE NAVEGACIÓN
+   ========================================================================== */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+}
+
+.nav-admin-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-muted);
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  transition: all var(--transition-fast);
+}
+
+.nav-admin-link:hover {
+  color: var(--color-guamal-green);
+  border-color: var(--color-guamal-green);
+  background-color: var(--color-white);
+}
+
+/* Botón Hamburguesa Móvil */
+.mobile-toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  color: var(--color-guamal-green);
+  background-color: rgba(30, 58, 52, 0.06);
+  transition: all var(--transition-fast);
+}
+
+@media (min-width: 992px) {
+  .mobile-toggle-btn {
+    display: none;
+  }
+}
+
+.mobile-toggle-btn:hover {
+  background-color: rgba(30, 58, 52, 0.12);
+}
+
+/* ==========================================================================
+   MENÚ MÓVIL DESPLEGABLE (Drawer)
+   ========================================================================== */
+.mobile-drawer {
+  position: fixed;
+  top: 76px;
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 76px);
+  background-color: var(--color-guamal-cream);
+  z-index: var(--z-dropdown);
+  display: flex;
+  flex-direction: column;
+  padding: var(--spacing-6);
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+  overflow-y: auto;
+}
+
+.mobile-drawer.open {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+  margin-bottom: var(--spacing-8);
+}
+
+.mobile-nav-link {
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-guamal-green);
+  padding: var(--spacing-3) var(--spacing-4);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mobile-nav-link.active {
+  background-color: var(--color-guamal-green);
+  color: var(--color-white);
+}
+
+.mobile-drawer-footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+  padding-top: var(--spacing-6);
+  border-top: 1px solid var(--color-border);
+}

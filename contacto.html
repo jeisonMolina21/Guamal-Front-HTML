@@ -1,0 +1,250 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto y Ubicación | Guamal Mini Barrio (Villa El Remanso)</title>
+  <meta name="description" content="Comunícate con Guamal Mini Barrio (Villa El Remanso). Conoce nuestra ubicación, canales de atención, cómo llegar y preguntas frecuentes.">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Hojas de Estilo Desacopladas -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/booking.css">
+  <link rel="stylesheet" href="css/whatsapp.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header class="site-header">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22v-7M12 15a5 5 0 0 0 5-5c0-1.5-.7-2.9-1.8-3.8A5.98 5.98 0 0 0 9 6.2 5 5 0 0 0 7 10a5 5 0 0 0 5 5Z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span>Guamal Mini Barrio</span>
+          <span class="brand-text-sub">Villa El Remanso &bull; Meta, Colombia</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="alojamiento.html" class="nav-link">Cabañas</a>
+        <a href="experiencias.html" class="nav-link">Experiencias</a>
+        <a href="galeria.html" class="nav-link">Galería</a>
+        <a href="guamal.html" class="nav-link">Destino Guamal</a>
+        <a href="contacto.html" class="nav-link active">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="nav-admin-link">Personal / Admin</a>
+        <button class="btn btn-primary btn-sm" data-book-cabin="casa-ceiba">Reservar</button>
+        <button class="mobile-toggle-btn" id="mobileMenuToggle" aria-label="Abrir menú">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú Móvil -->
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link">Inicio &rarr;</a></li>
+      <li><a href="alojamiento.html" class="mobile-nav-link">Cabañas &rarr;</a></li>
+      <li><a href="experiencias.html" class="mobile-nav-link">Experiencias &rarr;</a></li>
+      <li><a href="galeria.html" class="mobile-nav-link">Galería &rarr;</a></li>
+      <li><a href="guamal.html" class="mobile-nav-link">Destino Guamal &rarr;</a></li>
+      <li><a href="contacto.html" class="mobile-nav-link active">Contacto &rarr;</a></li>
+    </ul>
+  </aside>
+
+  <!-- Contenido -->
+  <main class="section">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-badge">Atención Personalizada</span>
+        <h1 class="section-title">Contáctanos y Planifica tu Visita</h1>
+        <p class="section-subtitle">
+          Estamos a tu disposición para resolver dudas sobre aforos, fechas especiales o indicaciones de ruta hacia Guamal.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Formulario -->
+        <div class="contact-card">
+          <h2 style="font-size:1.6rem; margin-bottom:12px;">Envíanos un Mensaje Directo</h2>
+          <p style="font-size:0.9rem; color:var(--color-text-secondary); margin-bottom:24px;">
+            Diligencia el formulario y nuestro equipo de reservas te responderá a la brevedad.
+          </p>
+
+          <form id="publicContactForm">
+            <div class="form-group">
+              <label class="form-label" for="contactName">Nombre Completo *</label>
+              <input type="text" id="contactName" class="form-control" required placeholder="Ej. Andrés Camargo">
+            </div>
+
+            <div class="form-row-2" style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+              <div class="form-group">
+                <label class="form-label" for="contactEmail">Correo Electrónico *</label>
+                <input type="email" id="contactEmail" class="form-control" required placeholder="tu-correo@email.com">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactPhone">Teléfono / WhatsApp</label>
+                <input type="tel" id="contactPhone" class="form-control" placeholder="310 123 4567">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactMessage">Mensaje o Consulta *</label>
+              <textarea id="contactMessage" class="form-control" rows="4" required placeholder="Cuéntanos cuántas personas viajan, fechas estimadas o dudas particulares..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg" style="margin-top:12px;">
+              Enviar Consulta
+            </button>
+          </form>
+        </div>
+
+        <!-- Panel de Información -->
+        <div class="contact-info-panel">
+          <div>
+            <h3 style="font-size:1.6rem; margin-bottom:8px;">Información de Contacto</h3>
+            <p style="font-size:0.9rem;">
+              Encuentra a continuación nuestras vías oficiales de atención y horario de recepción.
+            </p>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon-badge">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4 style="color:var(--color-white); font-size:1rem; margin-bottom:2px;">Ubicación</h4>
+              <p style="font-size:0.88rem; margin:0;">Sector Campestre Villa El Remanso, Guamal, Meta, Colombia</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon-badge">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <h4 style="color:var(--color-white); font-size:1rem; margin-bottom:2px;">Teléfono & WhatsApp</h4>
+              <p style="font-size:0.88rem; margin:0;">+57 310 345 6789</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon-badge">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h4 style="color:var(--color-white); font-size:1rem; margin-bottom:2px;">Horario de Atención</h4>
+              <p style="font-size:0.88rem; margin:0;">Lunes a Domingo: 7:00 AM - 8:30 PM</p>
+            </div>
+          </div>
+
+          <div style="margin-top:auto; padding-top:20px; border-top:1px solid rgba(255,255,255,0.15);">
+            <a href="https://wa.me/573103456789" target="_blank" class="btn btn-gold btn-block">
+              Escribir al WhatsApp Oficial
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Preguntas Frecuentes (FAQs) -->
+      <section class="faq-accordion">
+        <h2 style="text-align:center; margin-bottom:24px;">Preguntas Frecuentes (FAQs)</h2>
+
+        <div class="faq-item active">
+          <button class="faq-question">
+            ¿Cuáles son los horarios de Check-in y Check-out?
+            <span style="font-size:1.2rem;">&plus;</span>
+          </button>
+          <div class="faq-answer">
+            El Check-in oficial es a partir de las 3:00 PM y el Check-out se realiza hasta las 12:00 PM (mediodía). Si requieres ingreso anticipado o salida tardía, puedes solicitarlo previamente según disponibilidad de la cabaña.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Cómo funciona el pago del anticipo del 50%?
+            <span style="font-size:1.2rem;">&plus;</span>
+          </button>
+          <div class="faq-answer">
+            Para asegurar tus fechas se realiza una consignación o transferencia del 50% del valor total de la estadía (vía Bancolombia, Nequi o Daviplata). El 50% restante se cancela directamente en la recepción el día de tu llegada.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Se admiten mascotas en el complejo?
+            <span style="font-size:1.2rem;">&plus;</span>
+          </button>
+          <div class="faq-answer">
+            ¡Sí! Somos un complejo Pet Friendly. Las mascotas educadas son bienvenidas en Casa Ceiba y Casa Samán, solicitando mantenerlas con supervisión en las áreas comunes y respetando la fauna silvestre del predio.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Las cabañas cuentan con cocina para preparar alimentos?
+            <span style="font-size:1.2rem;">&plus;</span>
+          </button>
+          <div class="faq-answer">
+            Sí, todas nuestras cabañas disponen de cocina integral con nevera, estufa, loza, utensilios básicos y asador para que puedas preparar tus alimentos con total independencia.
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Guamal Mini Barrio (Villa El Remanso). Meta, Colombia.</div>
+      <div>Desarrollo Front-End &bull; Autor: Jeison Molina</div>
+    </div>
+  </footer>
+
+  <!-- Modal y WhatsApp -->
+  <div class="booking-modal-backdrop" id="bookingModalBackdrop">
+    <div class="booking-modal-container">
+      <div class="booking-modal-header"><h3 class="booking-modal-title">Reservar</h3><button class="modal-close-btn" id="bookingModalClose">&times;</button></div>
+      <div class="booking-modal-body" id="bookingModalDynamicContent"></div>
+    </div>
+  </div>
+
+  <div class="wa-floating-container">
+    <div class="wa-chat-popup" id="waChatPopup">
+      <div class="wa-chat-header"><div class="wa-header-info"><div class="wa-agent-avatar">GM</div><div class="wa-agent-meta"><h4>Asesor Villa El Remanso</h4><p>En línea</p></div></div><button class="wa-chat-close" id="waChatClose">&times;</button></div>
+      <div class="wa-chat-body">
+        <div class="wa-message-bubble">Hola, ¿en qué podemos ayudarte? Déjanos tu nombre.</div>
+        <form class="wa-form" id="waLeadForm">
+          <div class="wa-form-group"><input type="text" id="waGuestName" class="wa-form-input" placeholder="Tu nombre" required></div>
+          <button type="submit" class="wa-submit-btn">Hablar con Asesor</button>
+        </form>
+      </div>
+    </div>
+    <button class="wa-trigger-btn" id="waTriggerBtn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg></button>
+  </div>
+
+  <div class="toast-container"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
